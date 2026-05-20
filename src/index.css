@@ -1,0 +1,188 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+
+.home-page {
+  background-color: green;
+  height: 100vh;
+  width: 100vw;
+}
+
+.home-body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 50vh;
+  color: white;
+}
+
+nav {
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 1.5rem 10rem;
+  align-items: center;
+}
+
+.logo {
+  color: green;
+}
+
+.menu {
+  display: none;
+}
+
+.nav-bar ul {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-bar ul li {
+  list-style: none;
+}
+
+.nav-bar ul li a {
+  text-decoration: none;
+  color: green;
+  font-weight: 600;
+  letter-spacing: 0.02rem;
+  padding: 0.5rem 1rem;
+  transition: all 0.5s ease;
+}
+
+.nav-bar ul li a:hover {
+  background-color: green;
+  color: white;
+  border-radius: 5px;
+
+}
+
+.create-account-btn {
+  background-color: green;
+  border-radius: 5px;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.create-account-btn:hover {
+  background-color: rgb(2, 161, 2);
+}
+
+@media(max-width:1150px) {
+  nav {
+    background-color: green;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+    gap: 1rem;
+    padding: 2rem 6rem;
+  }
+
+  .home-page {
+    background-color: white;
+  }
+
+  .home-body {
+    color: green;
+  }
+
+  .logo {
+    padding: 0.5rem 1rem;
+    color: white;
+  }
+
+  .nav-bar ul {
+    width: 100%;
+    gap: 1rem;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .nav-bar ul li a {
+    color: white;
+  }
+
+  .nav-bar ul li a:hover {
+    background-color: white;
+    color: green;
+  }
+
+  .create-account-btn {
+    background-color: white;
+    color: green;
+  }
+
+  .create-account-btn:hover {
+    background-color: #fefefe;
+    color: rgb(5, 169, 5);
+  }
+
+  .hidden {
+    display: block;
+  }
+}
+
+@media (max-width:840px) {
+  .nav-bar ul {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .nav-bar ul li a:hover {
+    background-color: white;
+    color: green;
+  }
+
+  nav {
+    padding: 1rem 3rem;
+  }
+
+  .logo {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .menu {
+    display: block;
+    color: white;
+    font-size: 2rem;
+  }
+
+  .hidden {
+    display: none;
+  }
+}
+
+@media (max-width:480px) {
+  nav {
+    padding: 1rem 1rem;
+  }
+
+  .hidden {
+    display: none;
+  }
+}
+
+@media (max-width:600px) {
+  nav {
+    padding: 1rem 2rem;
+  }
+
+  .hidden {
+    display: none;
+  }
+}
